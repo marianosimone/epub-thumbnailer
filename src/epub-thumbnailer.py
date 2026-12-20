@@ -126,7 +126,7 @@ if len(sys.argv) != 4:
 # Which file are we working with?
 input_file = sys.argv[1]
 # Where do does the file have to be saved?
-output_file = sys.argv[2]
+output_file = sys.stdout if sys.argv[2] == "-" else sys.argv[2]
 # Required size?
 try:
     size = int(sys.argv[3])
