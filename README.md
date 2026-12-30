@@ -31,6 +31,13 @@ After installation, you might need to restart your file manager and remove cache
 
 # Stand-alone
 
+To install just the command-line tool without file manager integration:
+
+    pipx install git+https://github.com/marianosimone/epub-thumbnailer
+
+This installs both `epub-thumbnailer` and the original `epub-thumbnailer.py` command.
+For a single-file copy, use `src/epub_thumbnailer.py` with Pillow installed.
+
 This will look into the **epub_file** to find its cover, and will save a **size** px png file as **output_file**
 
     epub-thumbnailer <epub_file> <output_file> <size>

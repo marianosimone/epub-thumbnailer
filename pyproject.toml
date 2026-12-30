@@ -3,6 +3,8 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["epub_thumbnailer"]
 script-files = ["src/epub-thumbnailer.py"]
 
 [project]
@@ -22,6 +24,9 @@ classifiers = [
 dependencies = [
     "pillow"
 ]
+
+[project.scripts]
+epub-thumbnailer = "epub_thumbnailer:main"
 
 [project.urls]
 Homepage = "https://github.com/marianosimone/epub-thumbnailer"
